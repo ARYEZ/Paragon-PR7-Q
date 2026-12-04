@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1
+
+- The family list (`family.py`) knows the newest Paragon app: PR7-H (batch renamer and media manager),
+  so links between the apps and the PR7-U offer find it.
+
 ## 0.4.0
 
 PR7-Q runs on Linux's Plasma desktop (PR7-OS), where apps may not read the screen themselves (Wayland):
